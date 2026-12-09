@@ -14,4 +14,19 @@
     <Project Path="Tyuiu.TinkovSS.Sprint5.Task2.V29.Test/Tyuiu.TinkovSS.Sprint5.Task2.V29.Test.csproj" />
     <Project Path="Tyuiu.TinkovSS.Sprint5.Task2.V29/Tyuiu.TinkovSS.Sprint5.Task2.V29.csproj" />
   </Folder>
+  <Folder Name="/Task3/">
+    <Project Path="Tyuiu.TinkovSS.Sprint5.Task3.V24.Lib/Tyuiu.TinkovSS.Sprint5.Task3.V24.Lib.csproj" />
+    <Project Path="Tyuiu.TinkovSS.Sprint5.Task3.V24.Test/Tyuiu.TinkovSS.Sprint5.Task3.V24.Test.csproj" />
+    <Project Path="Tyuiu.TinkovSS.Sprint5.Task3.V24/Tyuiu.TinkovSS.Sprint5.Task3.V24.csproj" />
+  </Folder>
+  <Folder Name="/Task4/">
+    <Project Path="Tyuiu.TinkovSS.Sprint5.Task4.V14.Lib/Tyuiu.TinkovSS.Sprint5.Task4.V14.Lib.csproj" />
+    <Project Path="Tyuiu.TinkovSS.Sprint5.Task4.V14.Test/Tyuiu.TinkovSS.Sprint5.Task4.V14.Test.csproj" />
+    <Project Path="Tyuiu.TinkovSS.Sprint5.Task4.V14/Tyuiu.TinkovSS.Sprint5.Task4.V14.csproj" />
+  </Folder>
+  <Folder Name="/Task5/">
+    <Project Path="Tyuiu.TinkovSS.Sprint5.Task5.V2.Lib/Tyuiu.TinkovSS.Sprint5.Task5.V2.Lib.csproj" />
+    <Project Path="Tyuiu.TinkovSS.Sprint5.Task5.V2.Test/Tyuiu.TinkovSS.Sprint5.Task5.V2.Test.csproj" />
+    <Project Path="Tyuiu.TinkovSS.Sprint5.Task5.V2/Tyuiu.TinkovSS.Sprint5.Task5.V2.csproj" />
+  </Folder>
 </Solution>
